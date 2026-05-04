@@ -1,0 +1,1 @@
+Create teacher without token validation worked. Response: {"message":"Missing or invalid Authorization header"}

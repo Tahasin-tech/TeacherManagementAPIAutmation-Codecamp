@@ -1,0 +1,1 @@
+Teacher with email obarton@example.org already exists in the list

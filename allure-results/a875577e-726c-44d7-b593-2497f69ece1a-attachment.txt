@@ -1,0 +1,1 @@
+Created teacher response data: {'name': 'Sarah Johnson', 'email': 'sonya33@example.net', 'designation': 'Professor', 'teacherId': 7853, 'department': 'CSE', '_id': '69f8cd764f5105aa3dfec935'}

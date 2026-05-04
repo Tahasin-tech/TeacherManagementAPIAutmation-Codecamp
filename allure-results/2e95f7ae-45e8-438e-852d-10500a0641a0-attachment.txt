@@ -1,0 +1,2 @@
+Student wiTH id 9387 deleted
+Student with id 9387 no longer exist
