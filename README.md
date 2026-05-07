@@ -92,7 +92,7 @@ The project includes:
    - Validates updated fields are reflected correctly
    - Shows what name was before update and what name was after update
 
-9. Update Teacher Email Reflection In List (PUT + GET)
+7. Update Teacher Email Reflection In List (PUT + GET)
 
    - Creates a teacher
    - Stores old email
@@ -103,14 +103,14 @@ The project includes:
    - Validates old email does not exist after update
    - Validates updated email exists in the list
 
-10. Delete Teacher (DELETE)
+8. Delete Teacher (DELETE)
 
    - Creates a teacher
    - Deletes teacher using teacherId
    - Validates delete status code
    - Validates deleted teacher cannot be retrieved again
 
-11. Negative Tests
+9. Negative Tests
 
    - Validates login with wrong credentials
    - Validates create teacher without token
